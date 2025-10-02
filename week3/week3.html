@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Multi Calculator</title>
+</head>
+<body>weight/hour/value1</p>
+  <input type="number" id="weight" />
+
+  <p>Enter width/height/minute/value2</p>
+  <input type="number" id="width" />
+
+  <br><br>
+  <button onclick="calculateArea()">Calculate Area</button>
+  <button onclick="calculatePerimeter()">Calculate Perimeter</button>
+  <button onclick="calculateAverage()">Calculate Average</button>
+  <button onclick="calculateBMI()">Calculate BMI</button>
+  <button onclick="CalculateTotalMinute()">Calculate Total Minute</button>
+  <button onclick="findMaxValue()">Find Max Value</button>
+
+
+  <p id="result"></p>
+
+  <script>
+    function calculateArea() {
+      let height = parseFloat(document.getElementById("weight").value);
+      let width = parseFloat(document.getElementById("width").value);
+      let area = height * width;
+
+      document.getElementById("result").innerHTML =
+        "The area of the rectangle " + width + " by " + height + " is " + area;
+    }
+
+    function calculatePerimeter() {
+      let height = parseFloat(document.getElementById("weight").value);
+      let width = parseFloat(document.getElementById("width").value);
+      let perimeter = 2 * (height + width);
+
+      document.getElementById("result").innerHTML =
+        "The perimeter of the rectangle " + width + " by " + height + " is " + perimeter;
+    }
+
+    function calculateAverage() {
+      let height = parseFloat(document.getElementById("weight").value);
+      let width = parseFloat(document.getElementById("width").value);
+      let average = (height + width) / 2;
+
+      document.getElementById("result").innerHTML =
+        "The average of " + width + " and " + height + " is " + average;
+    }
+
+    function calculateBMI() {
+      let weight = parseFloat(document.getElementById("weight").value);  
+      let height = parseFloat(document.getElementById("width").value); 
+      let bmi = weight / (height * height);
+
+      document.getElementById("result").innerHTML =
+        "With weight = " + weight + "kg and height = " + height + "m, the BMI is " + bmi.toFixed(2);
+    }
+    function CalculateTotalMinute() {
+      let hour = parseFloat(document.getElementById("weight").value);  
+      let minute = parseFloat(document.getElementById("width").value); 
+      let totalMinute = (hour * 60) + minute;
+
+      document.getElementById("result").innerHTML =
+        "With " + hour + " hour and " + minute + " minute, the total minute is " + totalMinute + " minutes";
+    }
+    function findMaxValue() {
+      let value1 = parseFloat(document.getElementById("weight").value);  
+      let value2 = parseFloat(document.getElementById("width").value); 
+      let maxValue = Math.max(value1, value2);
+
+      document.getElementById("result").innerHTML =
+        "The maximum value between " + value1 + " and " + value2 + " is " + maxValue;
+    }
+  </script>
+</body>
+</html>
